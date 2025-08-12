@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Solar PV placeholder">
+  <defs>
+    <linearGradient id="bgS" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bgS)"/>
+  <!-- sun -->
+  <g>
+    <circle cx="220" cy="180" r="80" fill="#f59e0b"/>
+    <g stroke="#f59e0b" stroke-width="10">
+      <line x1="220" y1="60" x2="220" y2="20"/>
+      <line x1="220" y1="300" x2="220" y2="340"/>
+      <line x1="100" y1="180" x2="60" y2="180"/>
+      <line x1="340" y1="180" x2="380" y2="180"/>
+    </g>
+  </g>
+  <!-- panel grid -->
+  <g transform="translate(420,380) skewX(-10)" stroke="#1d4ed8" stroke-width="10" fill="#c7d2fe">
+    <rect x="0" y="0" width="620" height="260" rx="12"/>
+    <g>
+      <path d="M0 65 H620 M0 130 H620 M0 195 H620"/>
+      <path d="M155 0 V260 M310 0 V260 M465 0 V260"/>
+    </g>
+  </g>
+  <g fill="#0f172a" opacity="0.65">
+    <text x="50%" y="740" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="56">Solar PV</text>
+  </g>
+</svg>
+
